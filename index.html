@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Najeeb Ullah</title>
+<meta name="claude:search" content="A personal academic homepage for a PhD researcher in machine learning privacy. Visitors can switch a small working diagram of a membership inference attack between a training record and an unseen one, then read papers, experience, education, awards and contact details. Pale green paper, deep green panels and one vermilion accent, set in a serif display face, like a lab notebook or an academic CV site.">
+<meta name="description" content="Najeeb Ullah, PhD candidate in Electrical and Computer Engineering at the National University of Singapore. I build membership inference attacks to measure what machine learning models leak about their training data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@500&family=Newsreader:opsz,wght@6..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav aria-label="Sections"><div class="wrap">
+  <a class="mark" href="#top">Najeeb Ullah<b>.</b></a>
+  <a href="#papers">Papers</a>
+  <a href="#about">About</a>
+  <a href="#experience">Experience</a>
+  <a href="#education">Education</a>
+  <a href="#contact">Contact</a>
+  <a href="cv/Najeeb_Ullah_CV.pdf">Résumé</a>
+</div></nav>
+
+<main id="top">
+
+<section class="hero"><div class="wrap">
+  <div class="hero-top">
+    <h1>Najeeb Ullah</h1>
+    <div>
+      <img class="portrait" src="photo.jpg" alt="Najeeb Ullah" width="168" height="168" fetchpriority="high">
+      <p class="lead">I study what machine learning models leak about their training data.</p>
+      <div class="actions">
+        <a class="btn btn--primary" href="mailto:najeeb.ullah@u.nus.edu">Email me</a>
+        <a class="btn" href="cv/Najeeb_Ullah_CV.pdf">Download résumé</a>
+      </div>
+    </div>
+  </div>
+
+  <figure class="lab diagram" aria-label="Diagram of a membership inference attack">
+    <div class="lab-head">
+      <p>Models are often more confident on records they were trained on. A membership inference attack reads that gap.</p>
+      <div class="switch" role="group" aria-label="Choose the record">
+        <button type="button" data-rec="in" aria-pressed="true">A training record</button>
+        <button type="button" data-rec="out" aria-pressed="false">An unseen record</button>
+      </div>
+    </div>
+    <ol class="flow">
+      <li><span class="k">1. Query</span><span class="v">A record <code>x</code></span></li>
+      <li><span class="k">2. Target model</span><span class="v">Image classifier</span></li>
+      <li><span class="k">3. What it returns</span>
+        <div class="bars" id="bars" aria-hidden="true"><span style="--h:.92"></span><span style="--h:.05"></span><span style="--h:.04"></span><span style="--h:.03"></span><span style="--h:.02"></span></div>
+        <span class="k" id="bars-note">One class far ahead of the rest</span></li>
+      <li><span class="k">4. Attack model says</span><span class="verdict" id="verdict" data-v="in" aria-live="polite">Member</span></li>
+    </ol>
+  </figure>
+</div></section>
+
+<section id="papers" class="alt"><div class="wrap">
+  <div class="head">
+    <h2>Papers</h2>
+    <p>Membership inference first, then my earlier work on quantum key distribution. Full list on <a href="https://scholar.google.com/citations?user=08MaTBYAAAAJ&amp;hl=en">Google Scholar</a>.</p>
+  </div>
+
+  <article class="feature">
+    <div>
+      <p class="fig">apcMIA</p>
+      <h3>Adaptive Perturbation-assisted Contrastive Membership Inference Attacks</h3>
+      <p><b>N. Ullah</b>, M. N. Aman, B. Sikdar. IEEE Conference on Communications and Network Security (CNS), 2026.</p>
+    </div>
+    <div class="award">
+      <span class="tag tag--hot">Best Paper Runner-Up</span>
+      <p>Recognised at IEEE CNS 2026. Code coming soon.</p>
+    </div>
+  </article>
+
+  <div class="group">
+    <h3>Membership inference</h3>
+    <ol class="rows">
+      <li><span class="yr">2026</span>
+        <div><h3>FiST: Contrastive Membership Inference Attacks via Learned Adversarial Perturbations</h3>
+          <p class="au"><b>N. Ullah</b>, M. N. Aman, B. Sikdar</p>
+          <p class="ve">IEEE Transactions on Dependable and Secure Computing (TDSC)</p></div>
+        <div class="state"><span class="tag">Under major revision</span></div></li>
+      <li><span class="yr">2024</span>
+        <div><h3>meMIA: Multilevel Ensemble Membership Inference Attack</h3>
+          <p class="au"><b>N. Ullah</b>, M. N. Aman, B. Sikdar</p>
+          <p class="ve">IEEE Transactions on Artificial Intelligence, 6(1), pp. 93-106</p></div>
+        <div class="state"><span class="tag">Code coming soon</span></div></li>
+    </ol>
+  </div>
+
+  <div class="group">
+    <h3>Quantum communication and quantum AI</h3>
+    <ol class="rows">
+      <li><span class="yr">2024</span>
+        <div><h3>Quantum AI: Uniting the Future of Smart Technologies</h3>
+          <p class="au">M. M. Khan, I. Bari, O. U. Khan, A. Akbar, S. Jeehan, <b>N. Ullah</b></p>
+          <p class="ve">Book chapter in Artificial Intelligence for Intelligent Systems, CRC Press, pp. 86-102</p></div>
+        <div class="state"></div></li>
+      <li><span class="yr">2023</span>
+        <div><h3>Information Reconciliation using BCH Code for Quantum-Conventional Channel Model</h3>
+          <p class="au">I. Bari, M. M. Khan, M. Kamal, <b>N. Ullah</b>, O. Khan, T. Hussain</p>
+          <p class="ve">Journal of Space Technology, 13(1), pp. 29-30</p></div>
+        <div class="state"></div></li>
+      <li><span class="yr">2021</span>
+        <div><h3>Soft decoding of short/medium length codes using ordered statistics for quantum key distribution</h3>
+          <p class="au">M. M. Khan, I. Bari, O. Khan, <b>N. Ullah</b>, M. Mondin, F. Daneshgaran</p>
+          <p class="ve">International Journal of Quantum Information, 19(06), 2150025</p></div>
+        <div class="state"></div></li>
+      <li><span class="yr">2021</span>
+        <div><h3>Results of the NATO project: “Analysis, design, and implementation of an end-to-end QKD link”</h3>
+          <p class="au">M. Mondin, F. Daneshgaran, S. Arnon, M. Genovese, I. Bari, O. Khan and 11 others, including <b>N. Ullah</b></p>
+          <p class="ve">Quantum Communications and Quantum Imaging XIX, Proc. SPIE 11835</p></div>
+        <div class="state"></div></li>
+    </ol>
+  </div>
+</div></section>
+
+<section id="about"><div class="wrap split">
+  <h2>About</h2>
+  <div>
+    <p>I’m a PhD candidate in Electrical and Computer Engineering at the National University of Singapore, supervised by Prof. Biplab Sikdar, on an NUS Research Scholarship. Given a trained model and one data record, can an attacker tell whether that record was used in training? I build attacks that answer that question, so we can measure how much a model leaks. I also work on differential privacy and on privacy in quantum machine learning.</p>
+    <p>Before NUS I lectured in computer science at NUST in Quetta, and before that I worked on quantum key distribution at NUCES-FAST in Peshawar.</p>
+    <ul class="interests" aria-label="Research interests">
+      <li class="tag">Machine learning privacy and security</li>
+      <li class="tag">Adversarial and contrastive learning for privacy</li>
+      <li class="tag">Quantum machine learning</li>
+      <li class="tag">Quantum communication and QKD</li>
+      <li class="tag">Information theory for leakage</li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="experience" class="alt"><div class="wrap">
+  <div class="head"><h2>Experience</h2><p>Research and teaching across three universities.</p></div>
+  <ol class="rows when">
+    <li><span class="yr">2023 to now</span>
+      <div><h3>Graduate researcher and teaching assistant, National University of Singapore</h3>
+        <p>Teaching assistant for CEG5302 Evolutionary and Multi-Objective Optimization and CEG5201/5202 Algorithms and Performance Optimization. I write rubrics, grade projects and run the student presentations.</p></div></li>
+    <li><span class="yr">2021 to 2023</span>
+      <div><h3>Lecturer, National University of Science and Technology, Quetta</h3>
+        <p>Taught programming fundamentals, object-oriented programming, data structures and algorithms, computer organization and assembly, computer architecture, intellectual property rights and human-computer interaction. My student teams took first and second places in programming competitions.</p></div></li>
+    <li><span class="yr">2019 to 2021</span>
+      <div><h3>Research associate, NUCES-FAST, Peshawar</h3>
+        <p>NATO-sponsored project G5263 on an end-to-end 400 km QKD link. I built channel encoders and ordered-statistics soft decoding, modelled quantum depolarization channels and implemented information reconciliation with the project’s international partners.</p></div></li>
+    <li><span class="yr">2017 to 2019</span>
+      <div><h3>Research assistant, NUCES-FAST, Peshawar</h3>
+        <p>A low-cost seismic monitoring network, funded by HEC Pakistan.</p></div></li>
+    <li><span class="yr">Internship</span>
+      <div><h3>Embedded software developer intern, CoreZee Technologies, Lahore</h3>
+        <p>Four months.</p></div></li>
+  </ol>
+</div></section>
+
+<section id="education"><div class="wrap">
+  <div class="head"><h2>Education</h2><p>Computer science in Peshawar, then a PhD in Singapore.</p></div>
+  <ol class="rows when">
+    <li><span class="yr">2023 to 2027</span>
+      <div><h3>PhD, Electrical and Computer Engineering, National University of Singapore</h3>
+        <p>Supervisor: Prof. Biplab Sikdar. Expected May 2027.</p></div></li>
+    <li><span class="yr">2017 to 2019</span>
+      <div><h3>MS Computer Science, NUCES-FAST, Peshawar</h3>
+        <p>Gold medal, CGPA 3.69/4.00. Thesis on a digital transmission system for seismic monitoring over a classical-quantum channel, supervised by Dr. Omar Usman Khan.</p></div></li>
+    <li><span class="yr">2013 to 2017</span>
+      <div><h3>BS Computer Science, NUCES-FAST, Peshawar</h3>
+        <p>Dean’s List of Honor, on a four-year PMNICTSP scholarship from the National ICT R&amp;D Fund.</p></div></li>
+  </ol>
+
+  <div class="cols" style="margin-top: var(--space-4xl)">
+    <div><h3>Awards</h3><ul>
+      <li>Best Paper Runner-Up, IEEE CNS<span>2026</span></li>
+      <li>NUS Research Scholarship<span>2023</span></li>
+      <li>Gold medal, MS Computer Science, NUCES-FAST<span>2019</span></li>
+      <li>Winner, MATLAB-Guru competition, NUTEC18<span>2018</span></li>
+      <li>Winner, CS Quiz, Olympiad Megathon16, IMSciences<span>2016</span></li>
+      <li>PMNICTSP undergraduate scholarship<span>2013</span></li>
+    </ul></div>
+    <div><h3>Talks and reviewing</h3><ul>
+      <li>Reviewer, IEEE Transactions on Artificial Intelligence<span>Journal reviewing</span></li>
+      <li>Reviewer, IEEE Internet of Things Journal<span>Journal reviewing</span></li>
+      <li>The next big thing: quantum computing and information technology<span>Invited talk, IEEE ICET 2019, NUCES-FAST</span></li>
+      <li>Security issues in the modern world and how to handle them<span>Microsoft Local Hack Day, NUCES-FAST</span></li>
+    </ul></div>
+    <div><h3>Certificates and tools</h3><ul>
+      <li>Fundamentals of AI/ML/SaMD Regulation<span>NUS</span></li>
+      <li>Introduction to Quantum Computing with Qiskit<span>IBM Quantum</span></li>
+      <li>Advanced Learning Algorithms; Supervised Machine Learning<span>Coursera</span></li>
+      <li>Python, C/C++, MATLAB, PyTorch, scikit-learn, Opacus, CUDA<span>Programming and ML</span></li>
+      <li>Qiskit, torchQuantum, LaTeX, Git, Linux<span>Quantum and tools</span></li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section id="contact" class="night"><div class="wrap split">
+  <div>
+    <h2>Contact</h2>
+    <p class="close-line">Working on privacy in machine learning? I’d like to hear about it.</p>
+  </div>
+  <ul class="contact">
+    <li><span>Email</span><a href="mailto:najeeb.ullah@u.nus.edu">najeeb.ullah@u.nus.edu</a></li>
+    <li><span>Google Scholar</span><a href="https://scholar.google.com/citations?user=08MaTBYAAAAJ&amp;hl=en">Najeeb Ullah</a></li>
+    <li><span>Résumé</span><a href="cv/Najeeb_Ullah_CV.pdf">Najeeb_Ullah_CV.pdf</a></li>
+    <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/najeeb-ullah-503a7095/">najeeb-ullah-503a7095</a></li>
+  </ul>
+</div></section>
+
+</main>
+
+<footer><div class="wrap"><p>Najeeb Ullah, National University of Singapore. Last updated December 2026.</p></div></footer>
+
+<script>
+{
+  const sets = {
+    in:  { h: [.92, .05, .04, .03, .02], note: 'One class far ahead of the rest', say: 'Member' },
+    out: { h: [.44, .26, .15, .1, .07], note: 'Spread across several classes', say: 'Not a member' }
+  };
+  const bars = document.querySelectorAll('#bars span');
+  const note = document.getElementById('bars-note');
+  const verdict = document.getElementById('verdict');
+  const btns = document.querySelectorAll('.switch button');
+  const show = key => {
+    const s = sets[key];
+    bars.forEach((b, i) => b.style.setProperty('--h', s.h[i]));
+    note.textContent = s.note;
+    verdict.textContent = s.say;
+    verdict.dataset.v = key;
+    btns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.rec === key)));
+  };
+  btns.forEach(b => b.addEventListener('click', () => show(b.dataset.rec)));
+}
+</script>
+</body>
+</html>
