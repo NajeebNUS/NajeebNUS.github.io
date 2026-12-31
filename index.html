@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Najeeb Ullah</title>
-<meta name="claude:search" content="A personal academic homepage for a PhD researcher in privacy for classical and quantum machine learning. Visitors can switch a small working diagram of a membership inference attack between a training record and an unseen one, then read papers, experience, education, awards and contact details. Pale green paper, deep green panels and one vermilion accent, set in a serif display face, like a lab notebook or an academic CV site.">
+<meta name="claude:search" content="A personal academic homepage for a PhD researcher in privacy for classical and quantum machine learning. Visitors read papers, experience, education, awards and contact details. Pale green paper, deep green panels and one vermilion accent, set in a serif display face, like a lab notebook or an academic CV site.">
 <meta name="description" content="Najeeb Ullah, PhD candidate in Electrical and Computer Engineering at the National University of Singapore. I study privacy attacks and defenses in classical and quantum machine learning.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@500&family=Newsreader:opsz,wght@6..72,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Newsreader:opsz,wght@6..72,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -38,23 +38,6 @@
     </div>
   </div>
 
-  <figure class="lab diagram" aria-label="Diagram of a membership inference attack">
-    <div class="lab-head">
-      <p>Models are often more confident on records they were trained on. A membership inference attack reads that gap.</p>
-      <div class="switch" role="group" aria-label="Choose the record">
-        <button type="button" data-rec="in" aria-pressed="true">A training record</button>
-        <button type="button" data-rec="out" aria-pressed="false">An unseen record</button>
-      </div>
-    </div>
-    <ol class="flow">
-      <li><span class="k">1. Query</span><span class="v">A record <code>x</code></span></li>
-      <li><span class="k">2. Target model</span><span class="v">Image classifier</span></li>
-      <li><span class="k">3. What it returns</span>
-        <div class="bars" id="bars" aria-hidden="true"><span style="--h:.92"></span><span style="--h:.05"></span><span style="--h:.04"></span><span style="--h:.03"></span><span style="--h:.02"></span></div>
-        <span class="k" id="bars-note">One class far ahead of the rest</span></li>
-      <li><span class="k">4. Attack model says</span><span class="verdict" id="verdict" data-v="in" aria-live="polite">Member</span></li>
-    </ol>
-  </figure>
 </div></section>
 
 <section id="papers" class="alt"><div class="wrap">
@@ -211,26 +194,5 @@
 
 <footer><div class="wrap"><p>Najeeb Ullah, National University of Singapore. Last updated December 2026.</p></div></footer>
 
-<script>
-{
-  const sets = {
-    in:  { h: [.92, .05, .04, .03, .02], note: 'One class far ahead of the rest', say: 'Member' },
-    out: { h: [.44, .26, .15, .1, .07], note: 'Spread across several classes', say: 'Not a member' }
-  };
-  const bars = document.querySelectorAll('#bars span');
-  const note = document.getElementById('bars-note');
-  const verdict = document.getElementById('verdict');
-  const btns = document.querySelectorAll('.switch button');
-  const show = key => {
-    const s = sets[key];
-    bars.forEach((b, i) => b.style.setProperty('--h', s.h[i]));
-    note.textContent = s.note;
-    verdict.textContent = s.say;
-    verdict.dataset.v = key;
-    btns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.rec === key)));
-  };
-  btns.forEach(b => b.addEventListener('click', () => show(b.dataset.rec)));
-}
-</script>
 </body>
 </html>
