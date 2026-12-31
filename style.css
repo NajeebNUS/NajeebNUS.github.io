@@ -63,7 +63,7 @@ nav a:not(.mark):hover { text-decoration: underline; text-decoration-color: var(
 .lab-title { color: var(--color-night-ink); font-size: clamp(28px, 3vw, 40px); }
 .lab-head p { margin: 0; color: var(--color-night-muted); max-width: 60ch; }
 .scroll { overflow-x: auto; }
-.qcircuit { display: block; width: 100%; min-width: 680px; height: auto; font-family: var(--font-body); }
+.qcircuit { display: block; width: 100%; min-width: 900px; height: auto; font-family: var(--font-body); }
 .q-wire { stroke: var(--color-night-rule); stroke-width: 2; }
 .q-pulse { stroke: var(--color-night-ink); stroke-width: 2; stroke-linecap: round; stroke-dasharray: 26 1600; stroke-dashoffset: 30; opacity: 0.85; animation: q-run 5.5s linear infinite; }
 @keyframes q-run { from { stroke-dashoffset: 30; } to { stroke-dashoffset: -810; } }
@@ -81,6 +81,16 @@ nav a:not(.mark):hover { text-decoration: underline; text-decoration-color: var(
 .q-ctrl { fill: var(--color-night-ink); }
 .q-targ { fill: none; stroke: var(--color-night-ink); stroke-width: 1.5; }
 .q-meter { fill: none; stroke: var(--color-night-ink); stroke-width: 1.5; }
+.q-gate--virtual { stroke-dasharray: 4 3; }
+.q-barrier { stroke: var(--color-night-rule); stroke-width: 1.5; stroke-dasharray: 2 5; }
+.q-cbit { stroke: var(--color-night-muted); stroke-width: 1.2; }
+.q-arrowhead { fill: var(--color-night-ink); }
+.q-gtext--out, .q-small--out { fill: var(--color-night); }
+.q-cpl { stroke: var(--color-night-rule); stroke-width: 1.5; }
+.q-cpl--used { stroke: var(--color-accent); stroke-width: 3; }
+.q-cpl--stub { stroke-dasharray: 3 3; }
+.q-node { fill: var(--color-night-2); stroke: var(--color-night-muted); stroke-width: 1; }
+.q-node--used { fill: var(--color-accent); stroke: var(--color-accent); }
 
 section { padding-block: var(--space-4xl); }
 section.alt { background: var(--color-paper-2); padding-block: var(--space-5xl); }
