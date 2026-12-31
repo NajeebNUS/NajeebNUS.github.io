@@ -1,4 +1,4 @@
-/* Hallmark · v2.0.0 · theme: custom · idea: "a researcher's page set like a lab notebook, one bright mark for what matters" · vibe: "lab notebook, exact, warm, one bright verdict" · paper: light celadon 165 · accent: chromatic-vermilion 32, the award and the portrait ring only · faces: Newsreader display, Atkinson Hyperlegible body · hero: name across the width beside the portrait and one line · nav: letter mark left, five section links · footer: one line under a dark contact band · job: read the work, then get in touch · signature: the featured apcMIA award card · posture: committed · axes: light/roman-serif/chromatic-vermilion · copy: from his CV, longer than the 450-word budget at his request · sweep: sloplint run, static tier */
+/* Hallmark · v2.0.0 · theme: custom · idea: "a researcher's page set like a lab notebook, one bright mark for what matters" · vibe: "lab notebook, exact, warm, one bright verdict" · paper: light celadon 165 · accent: chromatic-vermilion 32, the award, the portrait ring and the data-encoding gates · faces: Newsreader display, Atkinson Hyperlegible body · hero: name across the width beside the portrait and one line, over the quantum circuit panel · nav: letter mark left, five section links · footer: one line under a dark contact band · job: read the work, then get in touch · signature: a diagram of a variational quantum circuit, data gates in vermilion, a light pulse along the qubit wires · posture: committed · axes: light/roman-serif/chromatic-vermilion · copy: from his CV, longer than the 450-word budget at his request · sweep: sloplint run, static tier */
 /* Hallmark · dismissed 58 · the page carries his full CV, papers and awards at his request, about 820 words across eight sections */
 /* Hallmark · pre-emit critique: P4 H4 E4 S5 R4 V5 · weakest: R, the first screen is only name, portrait and one line; the featured paper carries the colour below it */
 
@@ -58,6 +58,30 @@ nav a:not(.mark):hover { text-decoration: underline; text-decoration-color: var(
 .btn--primary:hover { background: var(--color-ink-2); color: var(--color-paper); }
 .btn--primary:active { background: var(--color-muted); }
 
+.lab { margin-top: var(--space-2xl); background: var(--color-night); color: var(--color-night-ink); border-radius: var(--radius-card); padding: var(--space-xl) clamp(var(--space-lg), 4vw, var(--space-2xl)); }
+.lab-head { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: var(--space-md) var(--space-2xl); align-items: end; margin-bottom: var(--space-lg); }
+.lab-title { color: var(--color-night-ink); font-size: clamp(28px, 3vw, 40px); }
+.lab-head p { margin: 0; color: var(--color-night-muted); max-width: 60ch; }
+.scroll { overflow-x: auto; }
+.qcircuit { display: block; width: 100%; min-width: 680px; height: auto; font-family: var(--font-body); }
+.q-wire { stroke: var(--color-night-rule); stroke-width: 2; }
+.q-pulse { stroke: var(--color-night-ink); stroke-width: 2; stroke-linecap: round; stroke-dasharray: 26 1600; stroke-dashoffset: 30; opacity: 0.85; animation: q-run 5.5s linear infinite; }
+@keyframes q-run { from { stroke-dashoffset: 30; } to { stroke-dashoffset: -810; } }
+.q-ket { fill: var(--color-night-ink); font-family: var(--font-display); font-size: 20px; }
+.q-label { fill: var(--color-night-muted); font-size: 14px; font-weight: 700; }
+.q-small { fill: var(--color-night-muted); font-size: 13px; }
+.q-bracket { fill: none; stroke: var(--color-night-rule); stroke-width: 1; stroke-dasharray: 4 6; }
+.q-gate { fill: var(--color-night-2); stroke: var(--color-night-muted); stroke-width: 1; }
+.q-gate--data { fill: var(--color-accent); stroke: var(--color-accent); }
+.q-gate--out { fill: var(--color-night-ink); stroke: var(--color-night-ink); }
+.q-gate--out + .q-gtext { fill: var(--color-night); }
+.q-gtext { fill: var(--color-night-ink); font-size: 14px; font-weight: 700; }
+.q-gtext--data { fill: var(--color-accent-ink); }
+.q-link { stroke: var(--color-night-ink); stroke-width: 1.5; fill: none; }
+.q-ctrl { fill: var(--color-night-ink); }
+.q-targ { fill: none; stroke: var(--color-night-ink); stroke-width: 1.5; }
+.q-meter { fill: none; stroke: var(--color-night-ink); stroke-width: 1.5; }
+
 section { padding-block: var(--space-4xl); }
 section.alt { background: var(--color-paper-2); padding-block: var(--space-5xl); }
 section.night { background: var(--color-night); color: var(--color-night-ink); }
@@ -109,7 +133,7 @@ footer { background: var(--color-night); color: var(--color-night-muted); border
 footer p { margin: 0; }
 
 @media (max-width: 60rem) {
-  .hero-top, .feature, .head, .split { grid-template-columns: minmax(0, 1fr); }
+  .hero-top, .feature, .head, .split, .lab-head { grid-template-columns: minmax(0, 1fr); }
   .rows > li, .when > li { grid-template-columns: minmax(0, 1fr); gap: var(--space-xs); }
   .rows .state { justify-content: start; }
   .cols { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); }
@@ -120,4 +144,5 @@ footer p { margin: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   a, .btn { transition: none; }
+  .q-pulse { animation: none; opacity: 0; }
 }
